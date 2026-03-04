@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NextGen Innovators</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f3e8ff;
+        }
+
+        header {
+            background-color: #d8b4fe;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #c084fc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav button {
+            background: white;
+            border: none;
+            padding: 8px 15px;
+            margin: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        nav button:hover {
+            background-color: #ede9fe;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        footer {
+            background-color: #d8b4fe;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        form {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+        }
+
+        button.submit-btn {
+            background-color: #a855f7;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button.submit-btn:hover {
+            background-color: #9333ea;
+        }
+
+        #mainPage {
+            display: none;
+        }
+
+        #loginPage {
+            display: none;
+        }
+
+        .content-section {
+            display: none;
+        }
+
+        img {
+            width: 200px;
+            border-radius: 10px;
+        }
+
+        .back-btn {
+            background-color: #a855f7;
+            color: white;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .back-btn:hover {
+            background-color: #9333ea;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container" id="registrationPage">
+        <h1>Registration Form</h1>
+
+        <form id="regForm">
+            <label>Name:</label>
+            <input type="text" id="name" required>
+
+            <label>Email:</label>
+            <input type="email" id="email" required>
+
+            <label>Password:</label>
+            <input type="password" id="password" required>
+
+            <label>Birthdate:</label>
+            <input type="date" id="birthdate" required>
+
+            <label>Age:</label>
+            <input type="number" id="age" required>
+
+            <button type="submit" class="submit-btn">Register</button>
+        </form>
+    </div>
+
+    <div class="container" id="loginPage">
+        <h1>Login Form</h1>
+
+        <form id="loginForm">
+            <label>Email:</label>
+            <input type="email" id="loginEmail" required>
+
+            <label>Password:</label>
+            <input type="password" id="loginPassword" required>
+
+            <button type="submit" class="submit-btn">Login</button>
+        </form>
+    </div>
+
+    <div id="mainPage">
+
+        <header>
+            <h1>NextGen Innovators</h1>
+        </header>
+
+        <nav>
+            <button onclick="showHome()">Home</button>
+            <button onclick="showAbout()">About</button>
+            <button onclick="showContact()">Contact</button>
+        </nav>
+
+        <section id="home" class="content-section">
+            <article>
+                <h2>Group Members</h2>
+                <img src="https://scontent.fmnl16-1.fna.fbcdn.net/v/t1.15752-9/642426674_26047911934866636_7735765810510659461_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeESjbx8JxTrMHDkapE0H28jSI476GQ5kvxIjjvoZDmS_AfBG1P1iajjkFlSaSBWK0BfPJMKPevov201woPpu1-p&_nc_ohc=nHRvo-VvWtgQ7kNvwHcbCGk&_nc_oc=AdkrtDyku2Oei7PAAr2Eo5sAiIZezCteGfHgpaMERiD_r9qbIZRi5sifcz9Ii72N0Hk&_nc_zt=23&_nc_ht=scontent.fmnl16-1.fna&_nc_ss=8&oh=03_Q7cD4wEf1ILI9scgg-g_K41wR2BRC69ZgtbaeK61TuZVeM_YGw&oe=69CF40E6" alt="Group placeholder image">
+                <ul>
+                    <li>Jhamelle Romanos</li> 	<h4> <a href="https://www.facebook.com/elle.rmxns" target="_blank">Facebook Link</a> <a href="https://www.instagram.com/lilmiss.rxckless/" target="_blank">Instagram Link</a> <h4>
+
+                    <li>Khernie Nhatan Neil Samson</li>  	<h4> <a href="https://www.facebook.com/khernienhataniell.samson/?_rdc=1&_rdr#" target="_blank">Facebook Link</a> <a href="https://www.instagram.com/kherniesams/" target="_blank">Instagram Link</a> <h4>
+
+                    <li>Angielyn Andal</li> 	<h4> <a href="https://www.facebook.com/angge.andal.9#" target="_blank">Facebook Link</a>  <a href="https://www.instagram.com/iamangelineeeeeeeeee/?fbclid=IwY2xjawQCTRZleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAEwAAEe_OTMnyTwbY7gAF_SxMDzwXlRYGDnY_KzpnsNm3NcwiXUa-qa096tAhVmf0E_aem_8u_gkx7qbND6UQ4YMvB3Hw" target="_blank">Instagram Link</a> <h4>
+
+                    <li>Ian Kyl Ibong</li> 	<h4> <a href="https://www.facebook.com/profile.php?id=61579713656669" target="_blank">Facebook Link</a> <a href="https://www.instagram.com/iankyller?igsh=NWE3NnA0ZDhwcTVs&utm_source=qr" target="_blank">Instagram Link</a> <h4>
+
+                    <li>Rochelle Navarro</li> 	<h4> <a href="https://www.facebook.com/rochelle.navarro.7549?rdid=10qP6FCJM3u44XZ0&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F15ZqwF5Mmf1%2F#" target="_blank">Facebook Link</a> <h4>
+
+                    <li>Samanta Allyson Senires</li> 	<h4> <a href="https://www.facebook.com/sammyjinx.2" target="_blank">Facebook Link</a> <a href="https://www.instagram.com/sam.snrs" target="_blank">Instagram Link</a> <h4>
+
+                </ul>
+                <h3>Group Motto</h3>
+                <p>"Strive for excellence and grow together."</p>
+            </article>
+        </section>
+
+        <section id="about" class="content-section">
+            <article>
+                <h2>About the Members</h2>
+
+                <p><strong>Jhamelle Romanos</strong> -  I am an aspiring Web Developer and IT Specialist with a strong passion for building responsive, user-friendly, and efficient digital solutions. I am dedicated to continuously improving my skills in programming, web design, and system management to meet the evolving demands of the technology industry..</p>
+                <p><strong>Khernie Nhatan Neil Samson</strong> - As a future professional in web development and information technology, I am committed to creating secure, innovative, and high-performing applications. I strive to combine technical expertise with creativity to develop solutions that enhance user experience and support organizational goals.</p>
+                <p><strong>Angielyn Andal</strong> - I am a motivated future Web Developer and IT Specialist who values problem-solving, critical thinking, and continuous learning. My goal is to design modern websites and manage IT systems that are reliable, scalable, and aligned with industry best practices.</p>
+                <p><strong>Ian Kyl Ibong</strong> - With a strong interest in coding, database management, and network systems, I aim to become a competent Web Developer and IT professional. I am focused on mastering emerging technologies to deliver efficient and sustainable digital solutions.</p>
+                <p><strong>Rochelle Navarro</strong> - As an aspiring IT Specialist and Web Developer, I am passionate about transforming ideas into functional and visually appealing web applications. I am determined to contribute to the digital world by developing innovative solutions that improve productivity and connectivity.</p>
+                <p><strong>Samanta Allyson Senires</strong> - As an aspiring IT Specialist and Web Developer, I am passionate about transforming ideas into functional and visually appealing web applications. I am determined to contribute to the digital world by developing innovative solutions that improve productivity and connectivity.</p>
+
+                <button class="back-btn" onclick="showHome()">Back to Home</button>
+            </article>
+        </section>
+
+        <section id="contact" class="content-section">
+            <article>
+                <h2>Contact Information</h2>
+                <ol>
+                    <li>Email: NexGenInnovators@email.com</li>
+                    <li>Phone: 09123456789</li>
+                    <li>Location: Pateros Technological College</li>
+                </ol>
+                <button class="back-btn" onclick="showHome()">Back to Home</button>
+            </article>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 My Personal Page. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const regForm = document.getElementById("regForm");
+        const loginForm = document.getElementById("loginForm");
+
+        const registrationPage = document.getElementById("registrationPage");
+        const loginPage = document.getElementById("loginPage");
+        const mainPage = document.getElementById("mainPage");
+
+        const home = document.getElementById("home");
+        const about = document.getElementById("about");
+        const contact = document.getElementById("contact");
+
+        let registeredEmail = "";
+        let registeredPassword = "";
+
+        regForm.addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            registeredEmail = document.getElementById("email").value;
+            registeredPassword = document.getElementById("password").value;
+
+            registrationPage.style.display = "none";
+            loginPage.style.display = "block";
+        });
+
+        loginForm.addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            const loginEmail = document.getElementById("loginEmail").value;
+            const loginPassword = document.getElementById("loginPassword").value;
+
+            if (loginEmail === registeredEmail && loginPassword === registeredPassword) {
+                loginPage.style.display = "none";
+                mainPage.style.display = "block";
+                showHome();
+            } else {
+                alert("Invalid email or password");
+            }
+        });
+
+        function hideAll() {
+            home.style.display = "none";
+            about.style.display = "none";
+            contact.style.display = "none";
+        }
+
+        function showHome() {
+            hideAll();
+            home.style.display = "block";
+        }
+
+        function showAbout() {
+            hideAll();
+            about.style.display = "block";
+        }
+
+        function showContact() {
+            hideAll();
+            contact.style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
